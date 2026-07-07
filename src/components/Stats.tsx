@@ -15,7 +15,6 @@ export function Stats({ totalVotes, yesPercentage = 50 }: { totalVotes: number; 
           <p className="text-headline-lg font-headline-lg text-secondary font-bold">{totalVotes}</p>
         </div>
         
-        {/* Vote Distribution Donut Chart */}
         <div className="bg-surface rounded-2xl p-6 shadow-puffy-inset flex flex-col items-center text-center hover:shadow-puffy transition-shadow duration-300 relative group overflow-hidden">
           <p className="text-label-lg font-label-lg text-tertiary mb-4 uppercase tracking-wider">Vote Distribution</p>
           

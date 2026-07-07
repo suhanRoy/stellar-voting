@@ -139,7 +139,6 @@ export default function Home() {
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 relative z-10">
           
-          {/* Main Content (Poll) - First on mobile, Center on desktop */}
           <section className="md:col-span-6 flex flex-col gap-4 opacity-0 animate-fade-in-up order-1 md:order-2" style={{ animationDelay: '200ms', animationFillMode: 'forwards' }}>
             <Hero totalVotes={totalVotes} />
             
@@ -152,12 +151,10 @@ export default function Home() {
             />
           </section>
 
-          {/* Left Sidebar - Third on mobile, Left on desktop */}
           <aside className="md:col-span-3 flex flex-col gap-4 opacity-0 animate-fade-in-up order-3 md:order-1" style={{ animationFillMode: 'forwards' }}>
             <ActivityFeed recentVotes={recentVotes} />
           </aside>
 
-          {/* Right Sidebar - Second on mobile, Right on desktop */}
           <aside className="md:col-span-3 flex flex-col gap-4 opacity-0 animate-fade-in-up order-2 md:order-3" style={{ animationDelay: '400ms', animationFillMode: 'forwards' }}>
             <Stats totalVotes={totalVotes} yesPercentage={yesPercentage} />
           </aside>

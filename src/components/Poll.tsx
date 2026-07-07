@@ -17,7 +17,6 @@ export function Poll({ totalVotes, yesPercentage, publicKey, voteLoading, handle
     <section id="poll" className="w-full">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         
-        {/* Option A */}
         <div 
           onClick={() => (!voteLoading && publicKey) && setSelectedChoice(true)}
           className={`bg-surface rounded-3xl shadow-puffy p-6 transition-all duration-300 border relative overflow-hidden group 
@@ -46,7 +45,6 @@ export function Poll({ totalVotes, yesPercentage, publicKey, voteLoading, handle
           </div>
         </div>
 
-        {/* Option B */}
         <div 
           onClick={() => (!voteLoading && publicKey) && setSelectedChoice(false)}
           className={`bg-surface rounded-3xl shadow-puffy p-6 transition-all duration-300 border relative overflow-hidden group 
@@ -77,7 +75,6 @@ export function Poll({ totalVotes, yesPercentage, publicKey, voteLoading, handle
 
       </div>
 
-      {/* Primary CTA */}
       <div className="flex justify-center mt-8">
         <button 
           onClick={() => {
